@@ -1,0 +1,4 @@
+node_modules/
+logs/
+progress.json
+test-queue/example/results.csv

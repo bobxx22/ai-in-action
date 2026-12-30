@@ -1,0 +1,41 @@
+run,started (UTC),minutes,rivals,maps,variants,"matches (3 per map and variant, my old best included)"
+1,2026-10-12 00:41,0.6,strong rivals,10,1,60
+2,2026-10-12 01:01,0.6,strong rivals,10,1,60
+3,2026-10-12 01:03,0.6,strong rivals,10,1,60
+4,2026-10-12 01:04,0.6,strong rivals,10,1,60
+5,2026-10-12 09:52,0.5,strong rivals,10,1,60
+6,2026-10-12 09:53,17.9,strong rivals,240,1,1440
+7,2026-10-12 10:11,5.0,versions written by models,120,3,1440
+8,2026-10-12 19:33,0.5,strong rivals,10,1,60
+9,2026-10-12 19:34,1.0,strong rivals,10,2,90
+10,2026-10-12 19:35,0.6,strong rivals,10,1,60
+11,2026-10-12 19:36,37.6,strong rivals,40,40,4920
+12,2026-10-12 20:14,43.1,mixed rivals,40,40,4920
+13,2026-10-13 13:24,20.7,mixed rivals,240,1,1440
+14,2026-10-13 13:45,23.6,strong rivals,240,1,1440
+15,2026-10-13 14:09,11.8,other rivals,120,1,720
+16,2026-10-13 14:23,7.5,versions written by models,240,1,1440
+17,2026-10-13 14:30,16.1,strong rivals,60,6,1260
+18,2026-10-13 14:46,10.1,mixed rivals,40,6,840
+19,2026-10-13 21:21,10.8,strong rivals,80,4,1200
+20,2026-10-13 21:31,4.1,versions written by models,80,4,1200
+21,2026-10-13 21:36,6.7,mixed rivals,80,4,1200
+22,2026-10-13 21:42,10.8,versions written by models,240,1,1440
+23,2026-10-13 21:53,18.9,strong rivals,240,1,1440
+24,2026-10-14 22:30,7.7,versions written by models,120,4,1800
+25,2026-10-14 22:37,15.1,strong rivals,120,4,1800
+26,2026-10-14 22:52,13.2,mixed rivals,120,4,1800
+27,2026-10-14 23:06,9.9,other rivals,120,4,1800
+28,2026-10-14 23:15,11.3,versions written by models,240,1,1440
+29,2026-10-14 23:27,19.8,strong rivals,240,1,1440
+30,2026-10-14 23:47,12.9,versions written by models,240,2,2160
+31,2026-10-15 00:00,25.0,strong rivals,240,2,2160
+32,2026-10-15 00:25,17.3,mixed rivals,240,2,2160
+33,2026-10-15 11:19,29.8,four newest versions,240,4,3600
+34,2026-10-15 11:49,14.4,strong rivals,120,4,1800
+35,2026-10-15 12:06,32.0,four newest versions,120,11,4320
+36,2026-10-15 12:38,20.3,versions written by models,120,11,4320
+37,2026-10-15 12:58,30.5,strong rivals,120,11,4320
+38,2026-10-15 13:28,17.6,four newest versions,240,2,2160
+39,2026-10-15 13:46,11.2,versions written by models,240,2,2160
+40,2026-10-15 13:57,21.4,strong rivals,240,2,2160

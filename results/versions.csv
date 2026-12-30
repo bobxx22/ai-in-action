@@ -1,0 +1,20 @@
+model,version,tested,rivals,maps,points compared with my old bot,error,on the chart
+Claude Opus 5.5,1,2026-10-03,strong,40,+0.50,0.19,yes
+Claude Opus 5.5,2,2026-10-03,strong,40,+0.35,0.20,yes
+Claude Opus 5.5,3,2026-10-03,strong,40,+0.70,0.23,yes
+Claude Opus 5.5,4,2026-10-04,strong,30,+0.27,0.21,yes
+Claude Opus 5.5,5,2026-10-04,strong,30,-0.53,0.27,yes
+Claude Sonnet 5.5,1,2026-10-03,general,20,+0.35,0.18,yes
+Claude Sonnet 5.5,2,2026-10-03,general,20,-0.55,,yes
+Claude Sonnet 5.5,3,2026-10-03,general,20,-0.65,,yes
+Gemini 3.1 Pro,1,2026-10-03,general,20,-0.85,,yes
+Gemini 3.1 Pro,2,2026-10-03,general,20,-0.95,,yes
+Gemini 3.1 Pro,3,2026-10-03,general,20,-1.40,,yes
+Gemini 3.8 Flash,1,2026-10-03,general,20,-2.50,,yes
+Gemini 3.8 Flash,2,2026-10-03,general,20,-5.15,,yes
+Gemini 3.8 Flash,3,2026-10-03,general,20,-3.25,,yes
+Claude Opus 5.5,2,2026-10-03,general,20,+0.15,0.22,no
+Claude Opus 5.5,3,2026-10-03,general,20,+0.45,0.18,no
+Claude Opus 5.5,3 (second test),2026-10-03,general,20,+0.30,0.11,no
+Claude Opus 5.5,3 (second test),2026-10-03,strong,40,+0.60,0.20,no
+Claude Opus 5.5,3 (second test),2026-10-04,strong,30,+0.47,0.19,no

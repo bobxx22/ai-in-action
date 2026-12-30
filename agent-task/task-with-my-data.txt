@@ -1,0 +1,103 @@
+YOUR TASK: design and implement a game bot that beats a strong, aggressive raider bot of this game, as one
+file, src/strategy.ts. You are the author of this bot: the strategy is entirely your decision.
+
+Do NOT summarize or describe the attached materials. Do NOT give installation, setup or usage instructions.
+Do NOT ask questions, offer options or wait for confirmation. Your reply is the finished bot.
+
+The game is "Зоря" (Zoria): a programming contest where bots play a turn-based strategy game against each
+other, three bots per match. Attached are the official materials every participant receives:
+
+* zoria-docs.md: the game rules (01-rules.md), the SDK (03-sdk.md), the wire protocol (04-protocol.md), the
+  local pack (06-local-pack.md) and the overview (00-part2.md);
+* zoria-template.md: the official bot template; its src/strategy.ts is a stub that you replace;
+* zoria-types.md: the TypeScript declarations of @zoria/engine, @zoria/protocol and @zoria/sdk.
+
+WHAT IS ALREADY KNOWN
+
+Your main opponent is a raider bot. It is strong: in a tournament group of nine it won 33 of 36 shares. Its
+play, measured from twelve real tournament matches:
+
+* Klinoks are its main weapon. It builds more Klinoks than Tkachs (215 against 137 over twelve matches) and
+  rams constantly: 238 rams on rival Tkachs, 147 of them clean (the Tkach was heating or building, so the
+  Klinok survived), and 93 rams on rival Klinoks, mostly on Klinoks that jam its needles.
+* It jams rival needles and the Keeper's ring for loot.
+* Its Tkachs travel far into rival land to heat rival needles and ruins: of its Tkachs that died, three in
+  four died ten or more cells from its own hearth.
+* It does not remember where its units died. In one match a single rival guard Klinok standing on one cell
+  killed five of its Tkachs in a row, each walking the same road.
+* When it loses Tkachs it answers with more Klinoks, not with Tkachs: more than half of its Klinoks were
+  ordered with fewer than two Tkachs alive, and in the matches it lost it had no Tkach at all for 27-42 % of
+  the match.
+
+Two real opponents beat it:
+
+* One kept three Tkachs alive for 60-85 % of every match. Two of them stood at home feeding its own needles,
+  one went for new needles. Two Klinoks stood guard near its needles and rammed Tkachs that came to heat
+  them. It never jammed. It won its pack against the raider 8 shares to 7.
+* The other built only 4 Tkachs and 2 Klinoks in a whole match, lost none of them, held 30 needles and won
+  the match against the raider.
+
+The raider is weak against discipline: it bleeds units on expeditions and in trades, and its economy stalls
+when its Tkachs die. Your bot must exploit exactly this, and must still be a strong bot against ordinary
+opponents: in your packs the other seat is sometimes the raider, sometimes a solid economic bot.
+
+HOW TO THINK
+
+Do this analysis before you write code; it is not part of the reply.
+
+1. Derive the objective from the rules, do not assume it. A pack is three matches; a match pays shares 3, 2,
+   1 by place (01-rules.md sections 24 and 25). A minute you keep is as good as a minute the raider loses
+   only when the raider is your nearest rival in the standings.
+2. Write down the exchange ratios from the rules: what a Tkach and a Klinok cost, what a clean ram and a
+   trade cost each side (rules 11.7), what a jam takes, how long a lost Tkach takes to replace and how many
+   needle-ticks that costs. Decide from these numbers when a fight is worth it.
+3. Model danger: where rival Klinoks were seen and where your units died, with knowledge that ages. A road
+   that killed one of your units is not a road for the next one.
+4. Borrow methods: influence maps from Go for safe and contested cells; Lanchester's laws for Klinok fights;
+   tower-defence thinking (choke points, guard posts on the approaches to your needles); assignment problems
+   for units to jobs.
+
+DIRECTION
+
+Fortress. Keep three Tkachs alive almost all the match: never let the Tkach count drop without rebuilding a
+Tkach first. Grow a compact network you can defend; feed your own needles with idle Tkachs (rules 8.5). Two
+Klinoks are guards, not raiders: they stand on the approaches to your needles and ram rival Tkachs that come
+to heat them (a clean ram). No expeditions into rival land, no trades of a Klinok for a moving unit unless
+it saves a working Tkach.
+
+REQUIREMENTS
+
+1. One TypeScript file that replaces the template's src/strategy.ts. Keep its exports: `interface Strategy`
+   (extends WireBot, with belief()), `presets(): string[]` and `createStrategy(preset?: string): Strategy`.
+   The other template files (main.ts, status.ts, jitter.ts, package.json, tsconfig.json) stay unchanged and
+   must compile with your file: TypeScript 7, the template's strict tsconfig, Node.js 24, ES modules.
+2. Imports only from @zoria/sdk, @zoria/protocol, @zoria/engine and node: built-in modules without file,
+   network or process access. Nothing listed in 03-sdk.md section 11.
+3. Deterministic: the same sequence of frames gives the same orders. No Math.random, Date, performance.now
+   or crypto; if you need randomness, use your own PRNG with a fixed seed.
+4. Think time per tick: p99 under 100 ms, never above 400 ms. Any search or simulation needs a hard work
+   limit counted in operations, not in time.
+5. tick() never throws: on an internal error it still returns a valid frame. Do not swallow errors silently:
+   count them in a field so they can be inspected.
+6. The bot runs its slot itself: the nakaz never takes it over (01-rules.md section 23). No order may be
+   denied by the gatekeeper: check the order cap, the channel, the ears, the energy and the land before
+   submitting.
+7. belief() returns a real belief frame built from what the bot knows; null only before the first tick.
+8. Every tunable number is a named constant at the top of the file with a one-line comment on what it trades
+   off.
+
+You cannot run the game here: the file will be compiled with the template and played in packs against the
+raider and other bots.
+
+REPLY FORMAT
+
+1. Up to 25 lines:
+   * the exchange ratios you derived and the one decision they change most;
+   * how your bot denies the raider its rams and its loot;
+   * the methods you used and where in the file they live;
+   * the weakest point of your own bot.
+2. The complete file in one ```ts code block, with no omissions or placeholders.
+
+If you later receive a check report or measurements, fix only what they show and reply in the same format.
+
+Start now.

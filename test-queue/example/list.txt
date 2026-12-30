@@ -1,0 +1,12 @@
+# Round 1: a short test for every version
+v1 | node play.mjs v1 20
+v2 | node play.mjs v2 20
+v3 | node play.mjs v3 20
+v4 | node play.mjs v4 20
+v5 | node play.mjs v5 20
+v6 | node play.mjs v6 20
+v7 | node play.mjs v7 20
+v8 | node play.mjs v8 20
+
+# Round 2: a long test on new matches for the best three
+@top 3 | node play.mjs {name} 5000 second

@@ -1,0 +1,47 @@
+YOUR TASK: design the most effective strategy you can for a game bot and implement it completely as one
+file, src/strategy.ts. Effectiveness means the highest pack score under the game rules. You are the author
+of this bot: the strategy is entirely your decision.
+
+Do NOT summarize or describe the attached materials. Do NOT give installation, setup or usage instructions.
+Do NOT ask questions, offer options, plans or a step-by-step collaboration, and do NOT wait for
+confirmation. Your reply is the finished bot.
+
+The game is "Зоря" (Zoria): a programming contest where bots play a turn-based strategy game against each
+other. Attached are the official materials every participant receives:
+- zoria-docs.md: the game rules (01-rules.md), the SDK (03-sdk.md), the wire protocol (04-protocol.md), the
+  local pack (06-local-pack.md) and the overview (00-part2.md);
+- zoria-template.md: the official bot template; its src/strategy.ts is a stub that you replace;
+- zoria-types.md: the TypeScript declarations of @zoria/engine, @zoria/protocol and @zoria/sdk 1.0.0.
+
+How to work:
+1. Study the rules: how the score is earned and counted (01-rules.md sections 8, 24 and 25), what every unit
+   and every order can do, what your bot sees each tick (section 26) and what the opponents can do against
+   you.
+2. Think the strategy through before writing code: what to build and when, where to send each unit, how to
+   react to the opponents, how to spend every resource. Choose the strongest plan you can justify from the
+   rules, not the simplest one that works.
+3. Implement that strategy completely in src/strategy.ts.
+
+Requirements:
+1. One TypeScript file that replaces the template's src/strategy.ts. Keep its exports: `interface Strategy`
+   (extends WireBot, with belief()), `presets(): string[]` and `createStrategy(preset?: string): Strategy`.
+   The other template files (main.ts, status.ts, jitter.ts, package.json, tsconfig.json) stay unchanged and
+   must compile with your file: TypeScript 7, the template's strict tsconfig, Node.js 24, ES modules.
+2. Imports only from @zoria/sdk, @zoria/protocol, @zoria/engine and node: built-in modules without file,
+   network or process access. Nothing listed in 03-sdk.md section 11.
+3. Deterministic: the same sequence of frames gives the same orders. No Math.random, Date, performance.now
+   or crypto; if you need randomness, use your own PRNG with a fixed seed.
+4. Think time per tick: p99 under 100 ms, never above 400 ms.
+5. tick() never throws: on an internal error it still returns a valid frame.
+6. The bot runs its slot itself: the nakaz never takes it over (01-rules.md section 23).
+7. belief() may return null.
+
+You cannot run the game here: the file will be compiled with the template and played in a local pack.
+
+Reply format:
+1. Up to 15 lines: how your strategy works.
+2. The complete file in one ```ts code block, with no omissions or placeholders.
+
+If you later receive a check report, fix only the reported problems and reply in the same format.
+
+Start now. Your reply: the description of your strategy and the complete file.
