@@ -1,6 +1,6 @@
 # Where the decision was mine
 
-This is the first table of the article in more detail. The quotes are from my chats. They are in Russian, so every quote has a translation.
+This is the table "What stays with me" from the article in more detail, with more moments. The quotes are from my chats. They are in Russian, so every quote has a translation.
 I fixed typos and cut what is not about the decision; the cuts are marked with […]. The times are Kyiv time.
 
 ## Five questions to copy
