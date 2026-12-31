@@ -1,0 +1,12 @@
+Below are several versions of the same text, marked with letters. You do not know who
+wrote them: don't guess.
+
+The task: [the same line]
+It is better if: [the same line]
+
+1. Be the lawyer of each version: what is strongest? Give a quote.
+2. Be its prosecutor: what is weakest? Give a quote. A point without a quote does not count.
+3. Score each one from 1 to 10 by the "better if" line. If in doubt, take the lower score.
+4. Don't just name a winner. Say which version to take as the base, and which exact pieces
+   of the others would make it stronger.
+5. List every claim I have to check myself.

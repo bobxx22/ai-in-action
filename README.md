@@ -1,11 +1,15 @@
 # AI in Action: the files behind the article
 
-These are the files from my article "I give AI the work, not the decisions", written for the
+These are the files from my article "Stop polishing one AI answer. Make five compete", written for the
 [AI in Action](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) bounty of
 [Superteam Ukraine](https://x.com/superteamukr). There is no magic prompt here. Take a file and change it for your own task.
 
 | File | What it is | What to take from it |
 |---|---|---|
+| [`prompts/versions.txt`](prompts/versions.txt) | The prompt for several versions of one task | Fill the brackets and paste it into several new chats |
+| [`prompts/judge.txt`](prompts/judge.txt) | The prompt for the judge | Put the versions under letters and paste them after it |
+| [`post-tournament/`](post-tournament/README.md) | Five versions of one X post, two mixes and all the scores of the judges | How the method looks on one small text |
+| [`models-and-limits.md`](models-and-limits.md) | Which model I take for what, and what is free | Checked on 30 December 2026, limits change often |
 | [`my-decisions/`](my-decisions/README.md) | Five moments from my chats where I did not take AI's word: what it said, what I answered, what came of it | Five short questions for any AI |
 | [`my-decisions/review-prompt.md`](my-decisions/review-prompt.md) | A review prompt in my own words | The shape: the problem, why it is so, how to solve it, and what not to do |
 | [`my-decisions/design-prompt.md`](my-decisions/design-prompt.md) | A design prompt after I threw out four ready-made styles | Questions instead of ready answers |

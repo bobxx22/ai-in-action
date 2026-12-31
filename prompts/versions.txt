@@ -1,0 +1,13 @@
+Several AIs are doing this same task separately. I will compare all versions without
+knowing who wrote which.
+
+Task: [one line]
+It is better if: [how you will tell which version wins]
+What I already know: [your facts, limits, examples]
+My current version: [paste it, if you have one]
+
+Don't ask questions or offer options. Make your strongest version.
+Don't invent facts that are not above.
+
+At the end add a short note: why this way, what you left out, what you could not check,
+the weakest point.
