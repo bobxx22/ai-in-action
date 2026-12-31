@@ -40,11 +40,11 @@ first evening stays as it is".
 > Somehow see it: if our units take the same road every time and die again and again, then the road is not that safe? […] And if our fighter keeps killing
 > rival units at one spot, maybe it should stay there?
 
-**What came of it, 02:48.** I had two ideas in one message, and the tests split them:
+**What came of it, the same night.** I had two ideas in one message, and the tests split them:
 
 | Idea | Points compared with the bot without it | Decision |
 |---|---|---|
-| Remember the dangerous road | +0.10 ± 0.05 and +0.15 ± 0.05 on 240 new maps | In the bot the same day ([commit](https://github.com/bobxx22/zorgame/commit/90cff3eae4)) |
+| Remember the dangerous road | Five long tests, each on 240 new maps: +0.10 ± 0.05, +0.15 ± 0.05, +0.07 ± 0.06, +0.11 ± 0.05, +0.10 ± 0.04 | In the bot the same day ([commit](https://github.com/bobxx22/zorgame/commit/90cff3eae4)) |
 | Wait in ambush | 0.11 and 0.12 lower in two test sets of four | Thrown out |
 
 ## 3. Questions instead of ready-made styles, 28 November
