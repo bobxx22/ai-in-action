@@ -1,6 +1,6 @@
 # AI in Action: the files behind the article
 
-These are the files from my article "Stop polishing one AI answer. Make five compete", written for the
+These are the files from my article ["Stop polishing one AI answer. Make five compete"](https://drive.google.com/file/d/1hYUK--IC264n5Hne7KxmkGCV8PfjVvK5/view?usp=sharing), written for the
 [AI in Action](https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups) bounty of
 [Superteam Ukraine](https://x.com/superteamukr). There is no magic prompt here. Take a file and change it for your own task.
 
